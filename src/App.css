@@ -1,0 +1,113 @@
+html.dark {
+  background-color: black !important;
+  color: white !important;
+}
+
+html.dark body {
+  background-color: black !important;
+  color: white !important;
+}
+/* Set body & html to take full height and center content */
+html, body {
+  height: 100%;
+  margin: 0;
+  font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #ffffff;
+  color: #000000;
+  transition: background-color 0.3s, color 0.3s;
+}
+
+/* Dark mode styles */
+html.dark, body.dark {
+  background-color: #1a1a1a;
+  color: #ffffff;
+}
+
+/* Container for the component */
+.app-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 2rem;
+  padding: 2rem;
+  text-align: center;
+}
+
+/* Header styling */
+.app-container h1 {
+  font-size: 2.5rem;
+  font-weight: 700;
+  margin: 0;
+}
+
+/* Dark/Light mode toggle button */
+.toggle-btn {
+  padding: 0.75rem 1.5rem;
+  font-size: 1rem;
+  font-weight: 500;
+  border: 2px solid #222;
+  border-radius: 0.5rem;
+  cursor: pointer;
+  background-color: #f0f0f0;
+  transition: all 0.25s;
+}
+
+html.dark .toggle-btn {
+  background-color: #333333;
+  border-color: #888;
+  color: #fff;
+}
+
+.toggle-btn:hover {
+  transform: scale(1.05);
+}
+
+/* Circle styling */
+.circle {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  border: 4px solid #222;
+  transition: background-color 0.3s, transform 0.3s;
+}
+
+/* Circle color buttons */
+.color-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 1rem;
+  margin-top: 1rem;
+}
+
+.color-buttons button {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  border: 2px solid #222;
+  cursor: pointer;
+  transition: transform 0.2s;
+}
+
+.color-buttons button:hover {
+  transform: scale(1.2);
+}
+.button-container {
+  display: flex;
+  justify-content: center;
+  width: 100%;
+}
+.toggle-btn {
+  padding: 0.75rem 1.5rem;
+  font-size: 1rem;
+  font-weight: 500;
+  border: 2px solid #222;
+  border-radius: 0.5rem;
+  cursor: pointer;
+  background-color: #f0f0f0;
+  transition: all 0.25s;
+}
